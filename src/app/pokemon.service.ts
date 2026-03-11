@@ -38,16 +38,16 @@ hoennPokemons = signal([
 ]);
 
 martItems = signal([
-  {id:1, name:'Nugget' , price:'$10,000'},
-  {id:2, name:'Big Mushroom' , price:'$5,000'},
-  {id:3, name:'Star Piece' , price:'$9,800'},
-  {id:4, name:'Stardust' , price:'$2,000'},
-  {id:5, name:'Tiny Mushroom' , price:'$500'},
-  {id:6, name:'Blue Shard' , price:'$3,000'},
-  {id:7, name:'Green Shard' , price:'$3,000'},
-  {id:8, name:'Red Shard' , price:'$3,000'},
-  {id:9, name:'Shoal Salt' , price:'$7,000'},
-  {id:10, name:'Shoal Shell' , price:'$7,000'},
+  {id:1, name:'Nugget' , price: 10000},
+  {id:2, name:'Big Mushroom' , price:5000},
+  {id:3, name:'Star Piece' , price:9800},
+  {id:4, name:'Stardust' , price:2000},
+  {id:5, name:'Tiny Mushroom' , price:500},
+  {id:6, name:'Blue Shard' , price:3000},
+  {id:7, name:'Green Shard' , price:3000},
+  {id:8, name:'Red Shard' , price:3000},
+  {id:9, name:'Shoal Salt' , price:7000},
+  {id:10, name:'Shoal Shell' , price:7000},
 
 ]);
  private cartItems = signal<any[]>([]);

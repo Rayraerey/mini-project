@@ -1,0 +1,52 @@
+.region-container {
+  padding: 20px;
+}
+
+h2 {
+  font-size: 1.8rem;
+  color: #333333;
+  margin-bottom: 8px;
+}
+
+.region-desc {
+  font-style: italic;
+  color: #555555;
+  margin-bottom: 24px;
+  max-width: 600px;
+}
+
+.card-grid {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: #f9a825;
+  border: 2px solid #333333;
+  border-radius: 12px;
+  padding: 16px;
+  width: 220px;
+  transition: transform 0.2s;
+}
+
+.card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 12px rgba(0, 0, 0, 0.3);
+}
+
+.card h3 {
+  margin: 0 0 8px;
+  color: #333333;
+}
+
+.label {
+  font-weight: bold;
+  color: #555555;
+}
+
+.desc {
+  font-style: italic;
+  color: #666666;
+  font-size: 0.9rem;
+}

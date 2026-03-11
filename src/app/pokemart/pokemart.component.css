@@ -1,0 +1,58 @@
+.mart {
+  padding: 24px;
+}
+
+h2 {
+  font-size: 1.8rem;
+  color: #333333;
+  margin-bottom: 20px;
+}
+
+.items-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-bottom: 32px;
+}
+
+.item-card {
+  background: #fdd835;
+  border: 2px solid #333333;
+  border-radius: 12px;
+  padding: 16px;
+  width: 160px;
+  text-align: center;
+  transition: transform 0.2s;
+}
+
+.item-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 12px rgba(0, 0, 0, 0.3);
+}
+
+.item-card h3 {
+  margin: 0 0 8px;
+  color: #333333;
+  font-size: 1rem;
+}
+
+.item-card p {
+  margin: 0 0 12px;
+  font-weight: bold;
+  color: #333333;
+}
+
+.item-card button {
+  background-color: #333333;
+  color: #ffeb3b;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 0.85rem;
+  transition: background-color 0.2s;
+}
+
+.item-card button:hover {
+  background-color: #555555;
+}
